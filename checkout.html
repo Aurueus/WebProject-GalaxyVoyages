@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Mission – Galaxy Voyages</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="nav-logo">🚀 Galaxy Voyages</a>
+            <button class="nav-toggle" id="navToggle">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="checkout.html" class="nav-link active">Book Now</a></li>
+                <li><a href="calculator.html" class="nav-link">Calculator</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="page-hero-content">
+                <p class="hero-tagline">PASSENGER BOOKING FORM</p>
+                <h1>Reserve Your Mission</h1>
+                <p class="page-hero-sub">Complete the form below to secure your seat aboard a Galaxy Voyages spacecraft. Launch windows fill up fast — don't miss yours.</p>
+            </div>
+        </section>
+
+        <section class="checkout-section">
+            <div class="checkout-wrapper">
+                <form class="booking-form" id="bookingForm" action="#" method="post">
+
+                    <fieldset class="form-fieldset">
+                        <legend>Passenger Information</legend>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" name="firstName" placeholder="e.g. Elena" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" placeholder="e.g. Rodriguez" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="you@earth.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+1 800 000 0000">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="dob">Date of Birth</label>
+                                <input type="date" id="dob" name="dob" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="nationality">Nationality</label>
+                                <input type="text" id="nationality" name="nationality" placeholder="e.g. Canadian">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="form-fieldset">
+                        <legend>Mission Details</legend>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="destination">Destination Planet</label>
+                                <select id="destination" name="destination" required>
+                                    <option value="" disabled selected>-- Select a planet --</option>
+                                    <option value="venus">🌕 Venus – Cloud City Tour</option>
+                                    <option value="mars">🔴 Mars – Red Planet Expedition</option>
+                                    <option value="jupiter">🟠 Jupiter – Outer Orbit Mission</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="ticketTier">Ticket Tier</label>
+                                <select id="ticketTier" name="ticketTier" required>
+                                    <option value="" disabled selected>-- Select a tier --</option>
+                                    <option value="economy">Economy Shuttle – $89,000</option>
+                                    <option value="luxury">Luxury Starliner – $340,000</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="launchDate">Preferred Launch Date</label>
+                                <input type="date" id="launchDate" name="launchDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="passengers">Number of Passengers</label>
+                                <input type="number" id="passengers" name="passengers" placeholder="1" min="1" max="8">
+                            </div>
+                        </div>
+                        <div class="form-group form-group-full">
+                            <label for="specialRequests">Special Requests or Medical Notes</label>
+                            <textarea id="specialRequests" name="specialRequests" placeholder="Any dietary requirements, medical conditions, or special requests for your voyage..." rows="4"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="form-fieldset">
+                        <legend>Emergency Contact</legend>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="emergencyName">Contact Full Name</label>
+                                <input type="text" id="emergencyName" name="emergencyName" placeholder="e.g. Marco Rodriguez">
+                            </div>
+                            <div class="form-group">
+                                <label for="emergencyRelation">Relationship</label>
+                                <input type="text" id="emergencyRelation" name="emergencyRelation" placeholder="e.g. Spouse, Parent">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="emergencyPhone">Emergency Phone Number</label>
+                            <input type="tel" id="emergencyPhone" name="emergencyPhone" placeholder="+1 800 000 0000">
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="form-fieldset">
+                        <legend>Terms &amp; Agreements</legend>
+                        <div class="form-checkbox-group">
+                            <input type="checkbox" id="termsAgree" name="termsAgree" required>
+                            <label for="termsAgree">I have read and agree to the Galaxy Voyages Interplanetary Travel Terms &amp; Conditions.</label>
+                        </div>
+                        <div class="form-checkbox-group">
+                            <input type="checkbox" id="medicalAgree" name="medicalAgree" required>
+                            <label for="medicalAgree">I confirm I am in good physical health and meet the minimum space-fitness requirements.</label>
+                        </div>
+                        <div class="form-checkbox-group">
+                            <input type="checkbox" id="marketingAgree" name="marketingAgree">
+                            <label for="marketingAgree">I'd like to receive mission updates and exclusive offers from Galaxy Voyages.</label>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-submit-area">
+                        <button type="submit" class="btn btn-primary btn-large" id="submitBtn">Confirm My Booking 🚀</button>
+                        <p class="form-note">Your booking will be confirmed within 48 hours via email. A deposit of 20% is required to secure your launch slot.</p>
+                    </div>
+                </form>
+
+                <div class="booking-confirmation" id="bookingConfirmation">
+                    <div class="confirmation-icon">🎉</div>
+                    <h2>Mission Confirmed!</h2>
+                    <p>Thank you for booking with Galaxy Voyages. Your application has been received. Our mission coordinators will contact you within 48 hours to finalise your launch slot and deposit.</p>
+                    <p><strong>Prepare for the journey of a lifetime.</strong></p>
+                    <a href="index.html" class="btn btn-outline">Return to Home</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="footer-logo">🚀 Galaxy Voyages</span>
+                <p>Making the cosmos accessible, one voyage at a time.</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="checkout.html">Book Now</a>
+                <a href="calculator.html">Calculator</a>
+            </div>
+            <p class="footer-copy">&copy; 2051 Galaxy Voyages Inc. All rights reserved across the solar system.</p>
+        </div>
+    </footer>
+
+    <script>
+        const toggle = document.getElementById('navToggle');
+        const links = document.getElementById('navLinks');
+        toggle.addEventListener('click', function() {
+            links.classList.toggle('open');
+        });
+
+        const form = document.getElementById('bookingForm');
+        const confirmation = document.getElementById('bookingConfirmation');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            form.style.display = 'none';
+            confirmation.style.display = 'block';
+        });
+    </script>
+</body>
+</html>

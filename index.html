@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxy Voyages – Cosmic Travel Agency</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="nav-logo">🚀 Galaxy Voyages</a>
+            <button class="nav-toggle" id="navToggle">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="checkout.html" class="nav-link">Book Now</a></li>
+                <li><a href="calculator.html" class="nav-link">Calculator</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="hero-tagline">THE FUTURE OF TRAVEL IS BEYOND THE STARS</p>
+                <h1 class="hero-title">Your Journey to the<br><span class="hero-highlight">Cosmos Awaits</span></h1>
+                <p class="hero-subtitle">Experience the universe like never before. Premium interplanetary travel packages departing from Earth to the most breathtaking worlds in our solar system.</p>
+                <div class="hero-buttons">
+                    <a href="destinations.html" class="btn btn-primary">Explore Destinations</a>
+                    <a href="pricing.html" class="btn btn-outline">View Packages</a>
+                </div>
+            </div>
+            <div class="hero-rocket">
+                <div class="rocket-container">
+                    <span class="rocket-icon">🚀</span>
+                </div>
+            </div>
+            
+        </section>
+
+        <section class="features">
+            <div class="section-header">
+                <h2>Why Travel With Us</h2>
+            </div>
+            <div class="features-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">🛸</div>
+                    <h3>Elite Space Fleet</h3>
+                    <p>Our state-of-the-art spacecraft are engineered for comfort, safety, and speed. Zero-gravity lounges and stellar panoramic windows included.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">🌌</div>
+                    <h3>Curated Routes</h3>
+                    <p>Every voyage is meticulously planned by our team of veteran cosmonauts and interplanetary travel experts with decades of deep-space experience.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">🪐</div>
+                    <h3>3 Planets to Explore</h3>
+                    <p>Choose from Venus cloud-city tours, Martian terrain expeditions, or the awe-inspiring Great Red Spot viewing orbit around Jupiter.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">🌠</div>
+                    <h3>24/7 Mission Support</h3>
+                    <p>Our ground control and onboard crew are available around the clock to ensure your interplanetary adventure is flawless from launch to landing.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="stats-banner">
+            <div class="stat-item">
+                <span class="stat-number">3,800+</span>
+                <span class="stat-label">Voyagers Launched</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">3</span>
+                <span class="stat-label">Planets Accessible</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Safe Return Rate</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">2031</span>
+                <span class="stat-label">Founded</span>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="cta-content">
+                <h2>Ready to Leave Earth Behind?</h2>
+                <p>Book your seat aboard a Galaxy Voyages spacecraft today. Limited berths available for each launch window.</p>
+                <a href="checkout.html" class="btn btn-primary">Book Your Mission</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="footer-logo">🚀 Galaxy Voyages</span>
+                <p>Making the cosmos accessible, one voyage at a time.</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="checkout.html">Book Now</a>
+                <a href="calculator.html">Calculator</a>
+            </div>
+            <p class="footer-copy">&copy; 2051 Galaxy Voyages Inc. All rights reserved across the solar system.</p>
+        </div>
+    </footer>
+
+    <script>
+        const toggle = document.getElementById('navToggle');
+        const links = document.getElementById('navLinks');
+        toggle.addEventListener('click', function() {
+            links.classList.toggle('open');
+        });
+    </script>
+</body>
+</html>

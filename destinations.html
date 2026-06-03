@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations – Galaxy Voyages</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="nav-logo">🚀 Galaxy Voyages</a>
+            <button class="nav-toggle" id="navToggle">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="destinations.html" class="nav-link active">Destinations</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="checkout.html" class="nav-link">Book Now</a></li>
+                <li><a href="calculator.html" class="nav-link">Calculator</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="page-hero-content">
+                <p class="hero-tagline">INTERPLANETARY DESTINATIONS</p>
+                <h1>Planet Explorer</h1>
+                <p class="page-hero-sub">Three extraordinary worlds. Infinite memories. Choose your destination and let Galaxy Voyages handle the rest.</p>
+            </div>
+        </section>
+
+        <section class="destinations-section">
+            <div class="section-header">
+                <h2>Our Solar Destinations</h2>
+            </div>
+
+            <div class="destinations-grid">
+                <article class="destination-card">
+                    <div class="destination-badge">HOT PICK</div>
+                    <div class="destination-image venus-bg">
+                        <span class="planet-emoji">🌕</span>
+                    </div>
+                    <div class="destination-body">
+                        <h3 class="destination-name">Venus</h3>
+                        <p class="destination-distance">📍 108.2 million km from Earth</p>
+                        <p class="destination-description">Float above the scorching clouds of our twin planet aboard luxury aerostat habitats. The Venusian cloud cities offer breathtaking sulphur-tinged sunsets that last for Earth days. A surreal, unforgettable experience for the bold traveller.</p>
+                        <ul class="destination-highlights">
+                            <li>Cloud City Habitat Stay</li>
+                            <li>Atmospheric Sunset Cruise</li>
+                            <li>Zero-Gravity Sky Diving</li>
+                        </ul>
+                        <div class="destination-footer">
+                            <span class="destination-duration">⏱ 14-Day Mission</span>
+                            <a href="checkout.html" class="btn btn-primary btn-sm">Book Venus</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <div class="destination-badge featured-badge">BESTSELLER</div>
+                    <div class="destination-image mars-bg">
+                        <span class="planet-emoji">🔴</span>
+                    </div>
+                    <div class="destination-body">
+                        <h3 class="destination-name">Mars</h3>
+                        <p class="destination-distance">📍 225 million km from Earth</p>
+                        <p class="destination-description">Walk the rust-red terrain of the Red Planet. Explore the colossal Valles Marineris canyon, climb the slopes of Olympus Mons — the tallest volcano in the solar system — and witness twin-moon moonrises over an alien horizon.</p>
+                        <ul class="destination-highlights">
+                            <li>Olympus Mons Expedition</li>
+                            <li>Martian Colony Visit</li>
+                            <li>Red Desert Rover Tour</li>
+                        </ul>
+                        <div class="destination-footer">
+                            <span class="destination-duration">⏱ 30-Day Mission</span>
+                            <a href="checkout.html" class="btn btn-primary btn-sm">Book Mars</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <div class="destination-badge">NEW ROUTE</div>
+                    <div class="destination-image jupiter-bg">
+                        <span class="planet-emoji">🟠</span>
+                    </div>
+                    <div class="destination-body">
+                        <h3 class="destination-name">Jupiter</h3>
+                        <p class="destination-distance">📍 778.5 million km from Earth</p>
+                        <p class="destination-description">Orbit the mightiest planet in our solar system. Watch the Great Red Spot storm — larger than Earth itself — churn below your viewport. Visit the moons of Io, Europa, and Ganymede on extended excursions from our orbiting station.</p>
+                        <ul class="destination-highlights">
+                            <li>Great Red Spot Fly-by</li>
+                            <li>Europa Ice Surface Walk</li>
+                            <li>Ganymede Overnight Camp</li>
+                        </ul>
+                        <div class="destination-footer">
+                            <span class="destination-duration">⏱ 60-Day Mission</span>
+                            <a href="checkout.html" class="btn btn-primary btn-sm">Book Jupiter</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="destination-info-strip">
+            <div class="info-strip-inner">
+                <div class="info-item">
+                    <span class="info-icon">🛡️</span>
+                    <span>Full mission insurance included on all routes</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon">🧬</span>
+                    <span>Pre-flight health screening &amp; training provided</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon">🍽️</span>
+                    <span>Gourmet zero-gravity meals on every flight</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="footer-logo">🚀 Galaxy Voyages</span>
+                <p>Making the cosmos accessible, one voyage at a time.</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="checkout.html">Book Now</a>
+                <a href="calculator.html">Calculator</a>
+            </div>
+            <p class="footer-copy">&copy; 2051 Galaxy Voyages Inc. All rights reserved across the solar system.</p>
+        </div>
+    </footer>
+
+    <script>
+        const toggle = document.getElementById('navToggle');
+        const links = document.getElementById('navLinks');
+        toggle.addEventListener('click', function() {
+            links.classList.toggle('open');
+        });
+    </script>
+</body>
+</html>

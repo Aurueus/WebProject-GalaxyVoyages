@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Calculator – Galaxy Voyages</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="nav-logo">🚀 Galaxy Voyages</a>
+            <button class="nav-toggle" id="navToggle">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="checkout.html" class="nav-link">Book Now</a></li>
+                <li><a href="calculator.html" class="nav-link active">Calculator</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="page-hero-content">
+                <p class="hero-tagline">COSMIC SCIENCE TOOL</p>
+                <h1>Weight &amp; Age Calculator</h1>
+                <p class="page-hero-sub">Curious what you'd weigh on Mars or how old you'd be on Jupiter? Enter your details below and discover your cosmic self.</p>
+            </div>
+        </section>
+
+        <section class="calculator-section">
+            <div class="calculator-wrapper">
+                <div class="calculator-card">
+                    <h2 class="calc-title">Enter Your Details</h2>
+
+                    <div class="calc-form">
+                        <div class="calc-group">
+                            <label for="earthWeight">Your Weight on Earth (kg)</label>
+                            <input type="number" id="earthWeight" placeholder="e.g. 70" min="1" max="500">
+                        </div>
+
+                        <div class="calc-group">
+                            <label for="earthAge">Your Age on Earth (years)</label>
+                            <input type="number" id="earthAge" placeholder="e.g. 28" min="1" max="150">
+                        </div>
+
+                        <div class="calc-group">
+                            <label for="planetSelect">Select Your Destination Planet</label>
+                            <select id="planetSelect">
+                                <option value="" disabled selected>-- Choose a planet --</option>
+                                <option value="venus">🌕 Venus</option>
+                                <option value="mars">🔴 Mars</option>
+                                <option value="jupiter">🟠 Jupiter</option>
+                            </select>
+                        </div>
+
+                        <button class="btn btn-primary btn-large calc-btn" id="calculateBtn">Calculate My Cosmic Stats ✦</button>
+                    </div>
+
+                    <div class="calc-results" id="calcResults">
+                        <div class="results-header">
+                            <span id="resultPlanetIcon" class="result-planet-icon"></span>
+                            <h3 id="resultPlanetName" class="result-planet-title"></h3>
+                        </div>
+                        <div class="results-grid">
+                            <div class="result-box">
+                                <span class="result-label">Your Weight</span>
+                                <span class="result-value" id="resultWeight"></span>
+                                <span class="result-unit">kg on this planet</span>
+                            </div>
+                            <div class="result-box">
+                                <span class="result-label">Your Age</span>
+                                <span class="result-value" id="resultAge"></span>
+                                <span class="result-unit">planetary years old</span>
+                            </div>
+                        </div>
+                        <p class="result-fact" id="resultFact"></p>
+                        <p class="result-note">Based on surface gravity ratios and orbital period data. Values are approximate.</p>
+                    </div>
+
+                    <div class="calc-error" id="calcError">
+                        <span>⚠️</span>
+                        <p id="calcErrorMessage">Please fill in all fields with valid values.</p>
+                    </div>
+                </div>
+
+                <div class="planet-facts-panel">
+                    <h3>Planet Facts</h3>
+                    <div class="planet-fact-card">
+                        <div class="planet-fact-icon">🌕</div>
+                        <div class="planet-fact-body">
+                            <h4>Venus</h4>
+                            <p>Gravity: <strong>0.904g</strong></p>
+                            <p>1 Venusian year = <strong>0.615 Earth years</strong></p>
+                            <p>You'd be slightly lighter but age much faster!</p>
+                        </div>
+                    </div>
+                    <div class="planet-fact-card">
+                        <div class="planet-fact-icon">🔴</div>
+                        <div class="planet-fact-body">
+                            <h4>Mars</h4>
+                            <p>Gravity: <strong>0.376g</strong></p>
+                            <p>1 Martian year = <strong>1.881 Earth years</strong></p>
+                            <p>You'd weigh less than half — and age more slowly!</p>
+                        </div>
+                    </div>
+                    <div class="planet-fact-card">
+                        <div class="planet-fact-icon">🟠</div>
+                        <div class="planet-fact-body">
+                            <h4>Jupiter</h4>
+                            <p>Gravity: <strong>2.528g</strong></p>
+                            <p>1 Jovian year = <strong>11.86 Earth years</strong></p>
+                            <p>You'd weigh over double — but time slows way down!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="footer-logo">🚀 Galaxy Voyages</span>
+                <p>Making the cosmos accessible, one voyage at a time.</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="checkout.html">Book Now</a>
+                <a href="calculator.html">Calculator</a>
+            </div>
+            <p class="footer-copy">&copy; 2051 Galaxy Voyages Inc. All rights reserved across the solar system.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        const toggle = document.getElementById('navToggle');
+        const links = document.getElementById('navLinks');
+        toggle.addEventListener('click', function() {
+            links.classList.toggle('open');
+        });
+    </script>
+</body>
+</html>
